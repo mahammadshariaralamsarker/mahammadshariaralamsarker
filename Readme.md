@@ -1,10 +1,8 @@
 <!-- Top SVG Header -->
 <img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
 
-<p align="center">
-  <h1>👋 Hi there, I'm Mahammad Shariar Alam Sarker!</h1>
-  <h3>Senior Web Developer · Full-Stack (MERN / PERN) · AI Automation</h3>
-</p>
+<h1 align="center">👋 Hi there, I'm Mahammad Shariar Alam Sarker!</h1>
+<h3 align="center">Senior Web Developer · Full-Stack (MERN / PERN) · AI Automation</h3>
 
 <p align="center">
   [![Portfolio](https://img.shields.io/badge/Portfolio-shariaralam.me-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shariaralam.me/)
