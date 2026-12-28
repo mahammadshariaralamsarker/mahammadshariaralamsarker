@@ -5,9 +5,9 @@
 <h3 align="center">Senior Web Developer · Full-Stack (MERN / PERN) · AI Automation</h3>
 
 <p align="center">
-  [![Portfolio](https://img.shields.io/badge/Portfolio-shariaralam.me-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shariaralam.me/)
-  [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B8801518788918-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=8801518788918)
-  [![Email](https://img.shields.io/badge/Email-mahammadshariaralam@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahammadshariaralam@gmail.com)
+  <a href="https://shariaralam.me/"><img src="https://img.shields.io/badge/Portfolio-shariaralam.me-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://api.whatsapp.com/send?phone=8801518788918"><img src="https://img.shields.io/badge/WhatsApp-%2B8801518788918-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:mahammadshariaralam@gmail.com"><img src="https://img.shields.io/badge/Email-mahammadshariaralam@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
